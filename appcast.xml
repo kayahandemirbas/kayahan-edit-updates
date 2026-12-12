@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Kayahan Edit</title>
+    <item>
+      <title>Sürüm 1.0.1</title>
+      <pubDate>Sat, 12 Dec 2026 13:08:15 +0000</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Bu sürümde iyileştirmeler ve yeni özellikler var.]]></description>
+      <enclosure url="https://github.com/kayahandemirbas/kayahan-edit-updates/releases/download/v1.0.1/KayahanEdit-1.0.1.zip" sparkle:edSignature="AfzLWUtA7KoxUBpfXwJZdwdqVIk9h8CyaSE7KMbip0XihZxeu7U5cxu7cJzOJRbcEEMIQE3WdIkNQEZ+NGSlAA==" length="50168528" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
